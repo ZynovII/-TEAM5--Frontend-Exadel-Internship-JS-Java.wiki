@@ -1,11 +1,6 @@
 #### Старт
-1. Делаем форк проекта.
-2. Из форка создаем на компьютере локальную копию  
-`git clone <адрес вашего форка>`
-3. Создаем ссылку на оригинальный репозиторий проекта (это нужно для того, чтобы подтягивать себе изменения, которые были внесены другими участниками)  
-`git remote add upstream https://github.com/RSS-team-lazy-flying-squirrels/travel-app.git` or 
-`git remote add upstream git@github.com:RSS-team-lazy-flying-squirrels/travel-app.git`
-Теперь, если набрать в консоли команду `git remote`, увидим ссылку не только на свой личный форк (origin), но и на репозиторий проекта (upstream).
+1. Cоздаем на компьютере локальную копию  
+`git clone git@github.com:ZynovII/-TEAM5--Frontend-Exadel-Internship-JS-Java.git`
 
 #### Цикл разработки
 1. Будучи в ветке `develop` подтягиваем себе изменения из оригинального репозитория  
